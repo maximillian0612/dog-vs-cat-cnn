@@ -1,0 +1,22 @@
+{
+  "custom_cnn": {
+    "accuracy": 0.695,
+    "precision": 0.6568364611260054,
+    "recall": 0.8166666666666667,
+    "f1": 0.7280832095096582,
+    "roc_auc": 0.7801444444444444
+  },
+  "transfer_learning": {
+    "accuracy": 0.9633333333333334,
+    "precision": 0.9512987012987013,
+    "recall": 0.9766666666666667,
+    "f1": 0.9638157894736842,
+    "roc_auc": 0.9963333333333333
+  },
+  "epochs_trained_custom": 16,
+  "epochs_trained_transfer": 10,
+  "img_size": 128,
+  "batch_size": 32,
+  "random_state": 42,
+  "trained_at": "2026-08-14T11:33:10"
+}
